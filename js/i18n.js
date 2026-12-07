@@ -1,9 +1,9 @@
-import { en } from "./locales/en.js";
-import { es } from "./locales/es.js";
-import { ru } from "./locales/ru.js";
+import { en } from "./locales/en.js?v=4";
+import { es } from "./locales/es.js?v=4";
+import { ru } from "./locales/ru.js?v=4";
 
 export const SUPPORTED_LOCALES = ["en", "es", "ru"];
-export const READY_LOCALES = new Set(["en"]);
+export const READY_LOCALES = new Set(["en", "ru"]);
 
 const DICTS = { en, es, ru };
 

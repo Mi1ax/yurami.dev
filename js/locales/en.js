@@ -10,7 +10,7 @@ export const en = {
     comingSoonLang: "Translation in progress (showing EN fallback)",
     footerLeft: "ELF 64-bit LSB executable · zero-framework · static",
     footerRight: "self-hosted on bare-metal Linux",
-    experienceTitle: "Experience",
+    experienceTitle: "Work Experience",
     projectsTitle: "Projects",
     educationTitle: "Education",
     languagesTitle: "Languages",
@@ -25,7 +25,7 @@ export const en = {
     rodata: {
       name: ".rodata",
       flags: "r--p",
-      title: "Experience & Projects",
+      title: "Work Experience & Projects",
     },
     data: {
       name: ".data",
@@ -53,7 +53,7 @@ export const en = {
       role: "Freelance Software Developer · VehicleService",
       company: "Private Client · Closed-Source (by client request)",
       summary:
-        "Designed, developed, and actively maintain a custom 1C-like desktop ERP/management application for structured business data storage, Excel import, and automated Word & Excel document/report generation, with unit tests and ongoing technical enhancements.",
+        "Designed, developed, and actively maintain a custom desktop ERP/management application for structured business data storage, Excel import, and automated Word & Excel document/report generation, with unit tests and ongoing technical enhancements.",
       stack: ["C#", ".NET 8", "Avalonia UI", "Word / Excel Reporting", "Unit Testing"],
     },
   ],
@@ -81,10 +81,10 @@ export const en = {
     {
       id: "drawer-watcher",
       name: "DrawerWatcher",
-      kind: "Diploma Project / Networking",
+      kind: "Coursework / Networking",
       year: "2023 — 2025",
       summary:
-        "Diploma thesis project for Moscow College: multithreaded client/server application built on a custom C#/.NET engine (CouscousEngine) with dedicated networking threads, unsafe memory blocks, Raylib rendering, and ImGui.NET UI.",
+        "College coursework project: multithreaded client/server application built on a custom C#/.NET engine (CouscousEngine) with dedicated networking threads, unsafe memory blocks, Raylib rendering, and ImGui.NET UI.",
       stack: ["C#", ".NET", "Raylib", "ImGui.NET", "RiptideNetworking"],
       link: "https://github.com/Mi1ax/DrawerWatcher",
     },

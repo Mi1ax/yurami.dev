@@ -1,4 +1,4 @@
-import { getDict, getInitialLocale, READY_LOCALES, setLocale } from "./i18n.js";
+import { getDict, getInitialLocale, READY_LOCALES, setLocale } from "./i18n.js?v=4";
 
 const SECTION_ORDER = ["text", "rodata", "data", "symtab"];
 
