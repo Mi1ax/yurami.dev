@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>yurami.dev — Systems &amp; Low-Level Engineer</title>
+  <meta name="description" content="CV of Yuriy (yurami) — C, Linux, Systems & Self-Hosted Infrastructure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="binary-name" id="ui-binary">yurami.elf</span>
+        <span class="sep">/</span>
+        <span class="arch-tag" id="ui-arch">x86_64-linux-gnu</span>
+      </div>
+
+      <nav class="top-nav" id="top-nav" aria-label="Sections"></nav>
+
+      <div class="topbar-right">
+        <div class="segmented lang-switch" role="group" aria-label="Language">
+          <button class="seg-btn active" data-lang="en">EN</button>
+          <button class="seg-btn" data-lang="es">ES</button>
+          <button class="seg-btn" data-lang="ru">RU</button>
+        </div>
+
+        <button class="action-btn" id="btn-print" title="Print / Save as PDF">CV.pdf</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="fallback-banner hidden" id="fallback-banner"></div>
+
+  <main class="container" id="main-content"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="ui-footer-left">ELF 64-bit LSB executable · zero-framework · static</span>
+      <span id="ui-footer-right">self-hosted on bare-metal Linux</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js?v=1"></script>
+</body>
+</html>
